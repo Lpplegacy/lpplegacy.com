@@ -1,0 +1,13 @@
+legacy-performance-partners/
+│
+├── index.html
+├── about.html
+├── services.html
+├── clients.html
+├── contact.html
+├── styles.css
+├── assets/
+│   ├── headshot.jpeg
+│   ├── logo.svg
+│
+└── README.md
